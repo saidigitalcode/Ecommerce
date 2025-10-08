@@ -6,6 +6,8 @@ import Home from "./pages/Home";
 import ProductDetails from "./pages/ProductDetails";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
+import AddProduct from "./pages/AddProduct"; // 👈 Import new page
+import EditProduct from "./pages/EditProduct";
 
 function App() {
   return (
@@ -20,6 +22,8 @@ function App() {
           {/* Main app routes */}
           <Route path="/home" element={<Home />} />
           <Route path="/product/:id" element={<ProductDetails />} />
+          <Route path="/add-product" element={<AddProduct />} /> {/* 👈 New route */}
+          <Route path="/edit-product/:id" element={<EditProduct />} />
         </Routes>
       </Container>
     </Router>

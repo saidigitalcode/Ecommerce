@@ -7,7 +7,7 @@ const ProductCard = ({ product }) => {
     <Card sx={{ height: "100%" }}>
       <CardMedia
         component="img"
-        height="200"
+        height="150"
         image={product.image_url || "https://via.placeholder.com/200"}
         alt={product.name}
       />
